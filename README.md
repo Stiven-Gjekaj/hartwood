@@ -1,19 +1,17 @@
 <div align="center">
 
-<img src="assets/logo.svg" alt="hartwood" height="120">
-
-# hartwood
+![hartwood](assets/wordmark.svg)
 
 ### An RV64GC emulator in Rust that boots Linux in the browser
 
 _One core, for the terminal and for the web. No JIT, and no unsafe code._
 
-![Rust](https://img.shields.io/badge/rust-09090b?style=for-the-badge&logo=rust&logoColor=f4f4f5)
-![RISC-V](https://img.shields.io/badge/risc--v-27272a?style=for-the-badge&logo=riscv&logoColor=f4f4f5)
-![WebAssembly](https://img.shields.io/badge/webassembly-3f3f46?style=for-the-badge&logo=webassembly&logoColor=f4f4f5)
-[![MIT licence](https://img.shields.io/badge/mit_licence-e4e4e7?style=for-the-badge&logoColor=09090b)](LICENSE)
-[![Release](https://img.shields.io/github/v/release/Stiven-Gjekaj/hartwood?style=for-the-badge&label=release&labelColor=f4f4f5&color=f4f4f5)](https://github.com/Stiven-Gjekaj/hartwood/releases/latest)
-[![CI](https://img.shields.io/github/actions/workflow/status/Stiven-Gjekaj/hartwood/ci.yml?branch=main&style=for-the-badge&label=ci&labelColor=f4f4f5&color=f4f4f5)](https://github.com/Stiven-Gjekaj/hartwood/actions/workflows/ci.yml)
+![Rust](https://img.shields.io/badge/rust-15803d?style=for-the-badge&logo=rust&logoColor=050a06)
+![RISC-V](https://img.shields.io/badge/risc--v-22c55e?style=for-the-badge&logo=riscv&logoColor=050a06)
+![WebAssembly](https://img.shields.io/badge/webassembly-4ade80?style=for-the-badge&logo=webassembly&logoColor=050a06)
+[![MIT licence](https://img.shields.io/badge/mit_licence-86efac?style=for-the-badge&logoColor=050a06)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/Stiven-Gjekaj/hartwood?style=for-the-badge&label=release&labelColor=bbf7d0&color=bbf7d0)](https://github.com/Stiven-Gjekaj/hartwood/releases/latest)
+[![CI](https://img.shields.io/github/actions/workflow/status/Stiven-Gjekaj/hartwood/ci.yml?branch=main&style=for-the-badge&label=ci&labelColor=dcfce7&color=dcfce7)](https://github.com/Stiven-Gjekaj/hartwood/actions/workflows/ci.yml)
 
 <p align="center">
   <a href="https://stiven-gjekaj.github.io/hartwood/"><b>Live demo</b></a> |
