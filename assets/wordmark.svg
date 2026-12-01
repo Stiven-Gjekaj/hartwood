@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 828 180" width="828" height="180" role="img" aria-label="hartwood">
+  <title>hartwood</title>
+
+  <defs>
+    <!-- The green of a phosphor screen, from dim to bright along the word,
+         as the beam of an old terminal warms the glass. -->
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0.35">
+      <stop offset="0" stop-color="#15803d"/>
+      <stop offset="0.42" stop-color="#22c55e"/>
+      <stop offset="0.75" stop-color="#4ade80"/>
+      <stop offset="1" stop-color="#bef264"/>
+    </linearGradient>
+
+    <filter id="glow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- One scanline, tiled. -->
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000" opacity="0.28"/>
+    </pattern>
+  </defs>
+
+  <rect width="828" height="180" rx="16" fill="#050a06"/>
+  <rect x="6" y="6" width="816" height="168" rx="11"
+        fill="none" stroke="#22c55e" stroke-opacity="0.28" stroke-width="2"/>
+
+  <g filter="url(#glow)">
+    <!-- The prompt. -->
+    <path d="M0 0h12v12h-12zM12 12h12v12h-12zM24 24h12v12h-12zM36 36h12v12h-12zM24 48h12v12h-12zM12 60h12v12h-12zM0 72h12v12h-12z" fill="#22c55e" opacity="0.55"
+          transform="translate(48 48)"/>
+    <!-- The word, in a 5 by 7 font of 12 px cells. -->
+    <path d="M0 0h12v12h-12zM48 0h12v12h-12zM0 12h12v12h-12zM48 12h12v12h-12zM0 24h12v12h-12zM48 24h12v12h-12zM0 36h60v12h-60zM0 48h12v12h-12zM48 48h12v12h-12zM0 60h12v12h-12zM48 60h12v12h-12zM0 72h12v12h-12zM48 72h12v12h-12zM84 0h36v12h-36zM72 12h12v12h-12zM120 12h12v12h-12zM72 24h12v12h-12zM120 24h12v12h-12zM72 36h60v12h-60zM72 48h12v12h-12zM120 48h12v12h-12zM72 60h12v12h-12zM120 60h12v12h-12zM72 72h12v12h-12zM120 72h12v12h-12zM144 0h48v12h-48zM144 12h12v12h-12zM192 12h12v12h-12zM144 24h12v12h-12zM192 24h12v12h-12zM144 36h48v12h-48zM144 48h12v12h-12zM168 48h12v12h-12zM144 60h12v12h-12zM180 60h12v12h-12zM144 72h12v12h-12zM192 72h12v12h-12zM216 0h60v12h-60zM240 12h12v12h-12zM240 24h12v12h-12zM240 36h12v12h-12zM240 48h12v12h-12zM240 60h12v12h-12zM240 72h12v12h-12zM288 0h12v12h-12zM336 0h12v12h-12zM288 12h12v12h-12zM336 12h12v12h-12zM288 24h12v12h-12zM336 24h12v12h-12zM288 36h12v12h-12zM312 36h12v12h-12zM336 36h12v12h-12zM288 48h12v12h-12zM312 48h12v12h-12zM336 48h12v12h-12zM288 60h24v12h-24zM324 60h24v12h-24zM288 72h12v12h-12zM336 72h12v12h-12zM372 0h36v12h-36zM360 12h12v12h-12zM408 12h12v12h-12zM360 24h12v12h-12zM408 24h12v12h-12zM360 36h12v12h-12zM408 36h12v12h-12zM360 48h12v12h-12zM408 48h12v12h-12zM360 60h12v12h-12zM408 60h12v12h-12zM372 72h36v12h-36zM444 0h36v12h-36zM432 12h12v12h-12zM480 12h12v12h-12zM432 24h12v12h-12zM480 24h12v12h-12zM432 36h12v12h-12zM480 36h12v12h-12zM432 48h12v12h-12zM480 48h12v12h-12zM432 60h12v12h-12zM480 60h12v12h-12zM444 72h36v12h-36zM504 0h48v12h-48zM504 12h12v12h-12zM552 12h12v12h-12zM504 24h12v12h-12zM552 24h12v12h-12zM504 36h12v12h-12zM552 36h12v12h-12zM504 48h12v12h-12zM552 48h12v12h-12zM504 60h12v12h-12zM552 60h12v12h-12zM504 72h48v12h-48z" fill="url(#ink)" transform="translate(144 48)"/>
+    <!-- The cursor waits for a key, as the hart waits in wfi. -->
+    <rect x="732" y="48" width="48" height="84" fill="#4ade80" opacity="0.85">
+      <animate attributeName="opacity" values="0.85;0.85;0.1;0.1;0.85"
+               dur="1.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <rect width="828" height="180" rx="16" fill="url(#scanlines)"
+        opacity="0.5" pointer-events="none"/>
+</svg>
