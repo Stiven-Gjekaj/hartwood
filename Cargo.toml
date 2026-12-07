@@ -6,7 +6,7 @@ members = ["crates/*"]
 version = "1.0.0"
 edition = "2024"
 rust-version = "1.100"
-license = "MIT"
+license = "GPL-3.0-or-later"
 repository = "https://github.com/Stiven-Gjekaj/hartwood"
 authors = ["Stiven Gjekaj <stivenagostingjekaj@gmail.com>"]
 
