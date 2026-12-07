@@ -9,7 +9,7 @@ _One core, for the terminal and for the web. No JIT, and no unsafe code._
 ![Rust](https://img.shields.io/badge/rust-15803d?style=for-the-badge&logo=rust&logoColor=050a06)
 ![RISC-V](https://img.shields.io/badge/risc--v-22c55e?style=for-the-badge&logo=riscv&logoColor=050a06)
 ![WebAssembly](https://img.shields.io/badge/webassembly-4ade80?style=for-the-badge&logo=webassembly&logoColor=050a06)
-[![MIT licence](https://img.shields.io/badge/mit_licence-86efac?style=for-the-badge&logoColor=050a06)](LICENSE)
+[![GPL-3.0 licence](https://img.shields.io/badge/gpl--3.0_licence-86efac?style=for-the-badge&logoColor=050a06)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/Stiven-Gjekaj/hartwood?style=for-the-badge&label=release&labelColor=bbf7d0&color=bbf7d0)](https://github.com/Stiven-Gjekaj/hartwood/releases/latest)
 [![CI](https://img.shields.io/github/actions/workflow/status/Stiven-Gjekaj/hartwood/ci.yml?branch=main&style=for-the-badge&label=ci&labelColor=dcfce7&color=dcfce7)](https://github.com/Stiven-Gjekaj/hartwood/actions/workflows/ci.yml)
 
@@ -290,5 +290,5 @@ good next step. So are the extensions that Linux uses when it finds them
 
 ## Licence
 
-hartwood is under the [MIT licence](LICENSE). [TERMS.md](TERMS.md) says
+hartwood is under the [GPL-3.0-or-later licence](LICENSE). Each copy and fork must keep this licence and publish its source. [TERMS.md](TERMS.md) says
 what the licences of the guest images are.
